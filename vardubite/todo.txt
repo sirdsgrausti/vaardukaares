@@ -1,0 +1,6 @@
+add NYT's "center must be used" function
+make buttons CLICKABLE!
+make everyhting centered
+add instructions
+add functions/blit text for found and invalid words
+add more words (where from?)

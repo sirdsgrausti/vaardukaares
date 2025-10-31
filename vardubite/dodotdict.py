@@ -1,0 +1,1 @@
+words = ["nodot", "dodot", "atdot", "padot", "iedot", "piedot", "dodiet", "padodiet", "atdodiet", "iedodiet", "nododiet", "piedod"]
